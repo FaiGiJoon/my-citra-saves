@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "name": "Universal Emulator Save Database",
+  "description": "A universal database and index for game save files across multiple gaming platforms and emulators.",
+  "entries": [
+    {
+      "id": "0004000000055D00",
+      "title": "Pokémon X",
+      "platform": "Nintendo 3DS",
+      "platform_code": "3ds",
+      "region": "Global",
+      "path": "0004000000055D00/main",
+      "filename": "main",
+      "file_size": 415232,
+      "checksums": {
+        "sha256": "6f84c0e10c20148b03b336bdb62db085b86a936e8f5ac15daa316ae6bea03334",
+        "md5": "c7fc62f5349c3f6de41291e9b0f3cc60"
+      },
+      "compatible_emulators": [
+        "Citra",
+        "Lime3DS",
+        "Azahar",
+        "Panda3DS",
+        "C3DS"
+      ],
+      "notes": "Standard 3DS save data file ('main'). Compatible with Citra and 3DS hardware/CheckPoint.",
+      "updated_at": "2026-04-20T12:14:21Z"
+    }
+  ]
+}
